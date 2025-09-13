@@ -1,0 +1,376 @@
+{
+    "heading": "Assessment",
+    "topics": [
+      {
+        "heading": "Time-I",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "What is the time shown in the clock?<br><img width='40%' src='./assests/images/question/1.png'>",
+    "options": [
+      { "text": "10:10" },
+      { "text": "2:50" },
+      { "text": "10:00" },
+      { "text": "2:00" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "What is the time shown in the clock?<br><img width='40%' src='./assests/images/question/2.png'>",
+    "options": [
+      { "text": "8:00" },
+      { "text": "3:40" },
+      { "text": "8:15" },
+      { "text": "3:00" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "Matt is going to eat his lunch. The clock shows 21:30. What is the time in a 12 hour clock format?<br><img width='50%' src='./assests/images/question/3.png'>",
+    "options": [
+      { "text": "4 PM" },
+      { "text": "1 PM" },
+      { "text": "9:30 PM" },
+      { "text": "6:30 PM" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "Convert 30 minutes in seconds.",
+    "options": [
+      { "text": "300" },
+      { "text": "600" },
+      { "text": "1200" },
+      { "text": "1800" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": "Convert 5 hours into minutes.",
+    "options": [
+      { "text": "100" },
+      { "text": "200" },
+      { "text": "300" },
+      { "text": "600" }
+    ],
+    "answer": 2
+  }
+]
+
+        
+      },
+      {
+        "heading": "Time-II",
+        "questions": [
+  {
+    "questionNo": 6,
+    "question": "Convert 2 years into months.",
+    "options": [
+      { "text": "12" },
+      { "text": "18" },
+      { "text": "24" },
+      { "text": "30" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "If it is 2:00 PM in the Australian Central Standard Time Zone (ACST), what time is it in the Australian Eastern Standard Time Zone (AEST)?",
+    "options": [
+      { "text": "1:30 PM" },
+      { "text": "2:30 PM" },
+      { "text": "3:00 PM" },
+      { "text": "4:00 PM" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "If it is 2:00 PM in the Australian Eastern Standard Time Zone (AEST), what time is it in the Australian Central Standard Time Zone (ACST)?",
+    "options": [
+      { "text": "1:30 PM" },
+      { "text": "2:30 PM" },
+      { "text": "3:00 PM" },
+      { "text": "4:00 PM" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "A football match starts at 2:00 PM and ends at 4:00 PM. How long is the match?",
+    "options": [
+      { "text": "1 hour" },
+      { "text": "1 hour 30 minutes" },
+      { "text": "2 hours" },
+      { "text": "2 hours 30 minutes" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "A cricket match starts at 4:00 PM and ends at 7:00 PM. How long is the match?",
+    "options": [
+      { "text": "2 hours" },
+      { "text": "2 hours 30 minutes" },
+      { "text": "3 hours" },
+      { "text": "3 hours 30 minutes" }
+    ],
+    "answer": 2
+  }
+]
+
+      },
+      {
+        "heading": "Probability-I",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "What is the probability of getting head from tossing a coin?",
+    "options": [
+      { "text": "Even chance" },
+      { "text": "Certain" },
+      { "text": "Unlikely" },
+      { "text": "Impossible" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "What is the probability of getting a red ball from a basket of 4 red balls and 4 blue balls?",
+    "options": [
+      { "text": "Even chance" },
+      { "text": "Certain" },
+      { "text": "Unlikely" },
+      { "text": "Impossible" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "What is the probability of picking an apple from an orange tree?",
+    "options": [
+      { "text": "Even chance" },
+      { "text": "Certain" },
+      { "text": "Unlikely" },
+      { "text": "Impossible" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 4,
+    "question": "Events which are impossible have probability _____.",
+    "options": [
+      { "text": "0" },
+      { "text": "1" },
+      { "text": "1/2" },
+      { "text": "2" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Events which are equally likely have probability _____.",
+    "options": [
+      { "text": "0" },
+      { "text": "1/2" },
+      { "text": "1" },
+      { "text": "2" }
+    ],
+    "answer": 1
+  }
+]
+
+      },
+      {
+        "heading": "Probability-II",
+        "questions": [
+  {
+    "questionNo": 6,
+    "question": "Which of the events this diagram follows.<br><img width='60%' src='./assests/images/question/4.png'>",
+    "options": [
+      { "text": "Mutually exclusive events" },
+      { "text": "Dependent events" },
+      { "text": "Independent events" },
+      { "text": "None of the above" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "When two events depend on each other they are called__________.",
+    "options": [
+      { "text": "Mutually exclusive events" },
+      { "text": "Dependent events" },
+      { "text": "Independent events" },
+      { "text": "None of the above" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Which of the events this diagram follows.<br><img width='35%' src='./assests/images/question/5.png'>",
+    "options": [
+      { "text": "Mutually exclusive events" },
+      { "text": "Dependent events" },
+      { "text": "Independent events" },
+      { "text": "None of the above" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "How many combinations can you make with 2 shirts (blue, black) and 2 pants (black, brown)?<br><img width='40%' src='./assests/images/question/6.png'>",
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "5" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "How many outcomes are possible if you roll a die?<br><img width='35%' src='./assests/images/question/7.png'>",
+    "options": [
+      { "text": "4" },
+      { "text": "5" },
+      { "text": "6" },
+      { "text": "7" }
+    ],
+    "answer": 2
+  }
+]
+
+           
+      },
+      {
+        "heading": "Symmetry-I",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "How many lines of symmetry does a square have?<br><img width='40%' src='./assests/images/question/8.png'>",
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "5" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "Which of the following letters has two types of symmetry?",
+    "options": [
+      { "text": "A" },
+      { "text": "B" },
+      { "text": "E" },
+      { "text": "H" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": "What types of symmetry does this diagram have?<br><img width='40%' src='./assests/images/question/9.png'>",
+    "options": [
+      { "text": "Reflection symmetry" },
+      { "text": "Translation symmetry" },
+      { "text": "Rotational symmetry" },
+      { "text": "None of the above" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "What is the order of symmetry of this figure?<br><img width='40%' src='./assests/images/question/10.png'>",
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "If a square is rotated 180°, it will look:",
+    "options": [
+      { "text": "Different" },
+      { "text": "Same" },
+      { "text": "Smaller" },
+      { "text": "Flipped" }
+    ],
+    "answer": 1
+  }
+]
+
+         
+      },
+      {
+        "heading": "Symmetry-II",
+        "questions": [
+  {
+    "questionNo": 6,
+    "question": "Which digit has both horizontal and vertical symmetry?",
+    "options": [
+      { "text": "0" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "What type of symmetry does this diagram have?<br><img width='40%' src='./assests/images/question/11.png'>",
+    "options": [
+      { "text": "Reflection symmetry" },
+      { "text": "Translation symmetry" },
+      { "text": "Rotational symmetry" },
+      { "text": "None of the above" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "What type of symmetry pattern is shown in the following diagram?<br><img width='60%' src='./assests/images/question/12.png'>",
+    "options": [
+      { "text": "Reflection" },
+      { "text": "Translation" },
+      { "text": "Rotation" },
+      { "text": "All of the above" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "What do fish scales show?<br><img width='40%' src='./assests/images/question/13.png'>",
+    "options": [
+      { "text": "Overlap" },
+      { "text": "Tessellation" },
+      { "text": "Rotation" },
+      { "text": "Reflection" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "What types of shapes are used in honeycomb tessellation?<br><img width='40%' src='./assests/images/question/14.png'>",
+    "options": [
+      { "text": "Circles" },
+      { "text": "Hexagons" },
+      { "text": "Triangles" },
+      { "text": "Squares" }
+    ],
+    "answer": 1
+  }
+]
+
+          
+      }
+    ]
+  }
+  
